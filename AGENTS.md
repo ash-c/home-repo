@@ -28,6 +28,10 @@ rules. Create new ADRs in the target repository using
   /home/ash/projects/github-infra. Clone from
   git@github.com:ash-c/github-infra.git if missing. Read its AGENTS.md first;
   infrastructure changes go through PRs, never local terraform apply.
+- mahere (task tracker for solo devs: React SPA + Hono API on Netlify with
+  Netlify Database): /home/ash/projects/mahere. Clone from
+  git@github.com:ash-c/mahere.git if missing. Read its AGENTS.md,
+  docs/status.md and relevant docs/adr/ records first.
 - portfolio (React and TypeScript personal portfolio deployed to Netlify):
   /home/ash/projects/portfolio. Clone from
   git@github.com:ash-c/portfolio.git if missing. Read its AGENTS.md first and
