@@ -22,6 +22,11 @@ rules. Create new ADRs in the target repository using
   PR descriptions. It never takes a major; run the target repository's checks
   afterwards.
 
+## Shared skills
+
+- `.devin/skills/launch-cloud-session/`: launch a Devin Cloud session in the
+  background to implement a local Plan-mode plan file (`/launch-cloud-session`).
+
 ## Other Repos
 
 - github-infra (Terraform for GitHub repositories and Netlify settings):
