@@ -21,6 +21,11 @@ rules. Create new ADRs in the target repository using
   entries, and `--json` for raw data. Each command prints Markdown tables for
   PR descriptions. It never takes a major; run the target repository's checks
   afterwards.
+- `scripts/sync-repos.sh`: cron-scheduled (`*/2 * * * *`) script that keeps
+  `home-repo` and every repo referenced in `AGENTS.md` cloned and pulled
+  (`--ff-only`) under `~/projects/`, force-checking out the default branch if
+  on another branch or detached HEAD and logging to
+  `~/.local/state/sync-repos.log`.
 
 ## Shared skills
 
